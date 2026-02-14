@@ -1,0 +1,23 @@
+.card-content {
+            padding: 20px;
+        }
+        .card-img {
+            width: 100%;
+            height: auto;
+        }
+        .card-title {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .card-subtitle {
+            font-size: 18px;
+            color: gray;
+        }
+        .card-text {
+            font-size: 16px;
+        }
+        .card-button {
+            margin: 5px 0;
+        }
+  
+        
